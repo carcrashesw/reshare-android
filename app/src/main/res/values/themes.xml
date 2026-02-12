@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ReShare" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#e6162d</item>
+        <item name="colorPrimaryVariant">#c70e24</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="android:statusBarColor">#c70e24</item>
+    </style>
+</resources>
